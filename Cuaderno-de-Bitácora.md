@@ -5,3 +5,34 @@
 En la reunión de hoy se hicieron los siguientes progresos:
 
 * [Juan](JuanFdelArco) añadió al diseño de la Cade-in-a-box los agujeros de los botones, parametrizados para poder modificarlos más adelante.
+
+### 3 de Octubre de 2017
+
+En la reunión de hoy se hicieron los siguientes progresos:
+
+* ASROB-cade I
+  * @JorgeRCobo terminó de instalar el detector de monedas. Y funciona!!
+  * @JorgeRCobo y David limpiaron el repositorio de la ASROB-CADE
+
+* Cade-in-a-Box
+  * Juan terminó la parte de abajo de la caja (Sin botones).
+
+### 28 de Septiembre de 2017
+* ASROB-cade I
+  * @JorgeRCobo dejó la máquina en su estado original.
+  * @JorgeRCobo perdió sus progresos por no guardar la partida (subir las cosas a GitHub).
+
+* Cade-in-a-Box
+  * Juan empezó a parametrizar el modelo de Cade-in-a-box. Le está empezando a molar FreeCAD.
+
+### 22 de Mayo de 2017
+* Habilitar el contador de monedas
+
+### 24 de Abril de 2017
+Primera reunión oficial de G.A.M.E como grupo de trabajo activo. En esta reunión hemos decidido nuestras líneas de trabajo:
+
+* ASROB-cade I: puesta a punto de la máquina
+  * Cerrar la máquina
+  * Decorar la máquina
+  * Cortar los tornillos
+  * Habilitar el contador de monedas
