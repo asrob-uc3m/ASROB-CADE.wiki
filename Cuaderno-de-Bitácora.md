@@ -1,4 +1,9 @@
 # 2017
+### 31 de Octubre de 2017
+
+En la reunión de hoy se hicieron los siguientes progresos:
+
+* [Juan](JuanFdelArco) añadió al diseño de la Cade-in-a-box la posición de los agujeros de los botones, y la tapa superior.
 
 ### 24 de Octubre de 2017
 
