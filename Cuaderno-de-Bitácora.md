@@ -2,19 +2,19 @@
 
 ### 15 de Noviembre de 2017 ###
 
-* [Juan](JuanFdelArco) redimensionar Cade-in-a-box con las medidas reales. Quejarse de FreeCAD mucho y muy fuerte.
+* [Juan](https://github.com/JuanFdelArco) redimensionar Cade-in-a-box con las medidas reales. Quejarse de FreeCAD mucho y muy fuerte hasta que descubrió que los puntos se seleccionan por el otro lado gracias a Manu.
 
 ### 31 de Octubre de 2017
 
 En la reunión de hoy se hicieron los siguientes progresos:
 
-* [Juan](JuanFdelArco) añadió al diseño de la Cade-in-a-box la posición de los agujeros de los botones, y la tapa superior.
+* [Juan](https://github.com/JuanFdelArco) añadió al diseño de la Cade-in-a-box la posición de los agujeros de los botones, y la tapa superior.
 
 ### 24 de Octubre de 2017
 
 En la reunión de hoy se hicieron los siguientes progresos:
 
-* [Juan](JuanFdelArco) añadió al diseño de la Cade-in-a-box los agujeros de los botones, parametrizados para poder modificarlos más adelante.
+* [Juan](https://github.com/JuanFdelArco) añadió al diseño de la Cade-in-a-box los agujeros de los botones, parametrizados para poder modificarlos más adelante.
 
 ### 3 de Octubre de 2017
 
