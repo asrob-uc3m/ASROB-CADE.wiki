@@ -2,7 +2,7 @@
 
 ### 15 de Noviembre de 2017 ###
 
-* [Juan](https://github.com/JuanFdelArco) redimensionar Cade-in-a-box con las medidas reales. Quejarse de FreeCAD mucho y muy fuerte hasta que descubrió que los puntos se seleccionan por el otro lado gracias a Manu.
+* [Juan](https://github.com/JuanFdelArco) redimensionó Cade-in-a-box con las medidas reales. También se quejó de FreeCAD mucho y muy fuerte hasta que descubrió que los puntos se seleccionan por el otro lado gracias a Manu.
 
 ### 31 de Octubre de 2017
 
