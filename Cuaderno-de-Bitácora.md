@@ -1,4 +1,9 @@
 # 2017
+
+### 15 de Noviembre de 2017 ###
+
+* [Juan](JuanFdelArco) redimensionar Cade-in-a-box con las medidas reales. Quejarse de FreeCAD mucho y muy fuerte.
+
 ### 31 de Octubre de 2017
 
 En la reunión de hoy se hicieron los siguientes progresos:
