@@ -1,5 +1,8 @@
 # 2017
 
+### 22 de Noviembre de 2017 ###
+* [Juan](https://github.com/JuanFdelArco) hoy no se ha peleado con FreeCAD (demasiado). Ha incluido el agujero de la pantalla en el modelo y ha redimensionado correctamente la CiB. Ha dejado documentado en el Spreadsheet del modelo las medidas que habria que cambiar para ambos tamaños de pantalla.
+
 ### 15 de Noviembre de 2017 ###
 
 * [Juan](https://github.com/JuanFdelArco) redimensionó Cade-in-a-box con las medidas reales. También se quejó de FreeCAD mucho y muy fuerte hasta que descubrió que los puntos se seleccionan por el otro lado gracias a Manu.
