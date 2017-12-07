@@ -3,7 +3,7 @@
 
 ## 5 de Diciembre de 2017 ##
 * [David](https://github.com/David-Estevez) ha probado a instalar una pantalla táctil de 5" con una Raspi 3 y una tarjeta clonada de la ASROB-CADE. Resultados [aquí](https://github.com/asrob-uc3m/ASROB-CADE/issues/18).
-* [Jorge](https://github.com/JorgeRCobo) y [David](https://github.com/David-Estevez) ...
+* [Jorge](https://github.com/JorgeRCobo) y [David](https://github.com/David-Estevez) probaron las otras dos pantallas y sus controladoras. En ambas se consiguio transmitir la señal de video, pero una de ellas tiene un fallo de alimentación. Todo el proceso descrito [aquí](https://github.com/asrob-uc3m/ASROB-CADE/issues/17#issuecomment-349714544)
 
 ### 22 de Noviembre de 2017 ###
 * [Juan](https://github.com/JuanFdelArco) hoy no se ha peleado con FreeCAD (demasiado). Ha incluido el agujero de la pantalla en el modelo y ha redimensionado correctamente la CiB. Ha dejado documentado en el Spreadsheet del modelo las medidas que habria que cambiar para ambos tamaños de pantalla.
@@ -28,28 +28,28 @@ En la reunión de hoy se hicieron los siguientes progresos:
 
 En la reunión de hoy se hicieron los siguientes progresos:
 
-* ASROB-cade I
-  * @JorgeRCobo terminó de instalar el detector de monedas. Y funciona!!
-  * @JorgeRCobo y David limpiaron el repositorio de la ASROB-CADE
+* ÑapaCade
+  * [Jorge](https://github.com/JorgeRCobo) terminó de instalar el detector de monedas. Y funciona!!
+  * [Jorge](https://github.com/JorgeRCobo) y David limpiaron el repositorio de la ASROB-CADE
 
 * Cade-in-a-Box
-  * Juan terminó la parte de abajo de la caja (Sin botones).
+  * [Juan](https://github.com/JuanFdelArco) terminó la parte de abajo de la caja (Sin botones).
 
 ### 28 de Septiembre de 2017
-* ASROB-cade I
-  * @JorgeRCobo dejó la máquina en su estado original.
-  * @JorgeRCobo perdió sus progresos por no guardar la partida (subir las cosas a GitHub).
+* ÑapaCade
+  * [Jorge](https://github.com/JorgeRCobo) dejó la máquina en su estado original.
+  * [Jorge](https://github.com/JorgeRCobo) perdió sus progresos por no guardar la partida (subir las cosas a GitHub).
 
 * Cade-in-a-Box
-  * Juan empezó a parametrizar el modelo de Cade-in-a-box. Le está empezando a molar FreeCAD.
+  * [Juan](https://github.com/JuanFdelArco) empezó a parametrizar el modelo de Cade-in-a-box. Le está empezando a molar FreeCAD.
 
 ### 22 de Mayo de 2017
-* Habilitar el contador de monedas
+* [Jorge](https://github.com/JorgeRCobo) habilitó el contador de monedas
 
 ### 24 de Abril de 2017
 Primera reunión oficial de G.A.M.E como grupo de trabajo activo. En esta reunión hemos decidido nuestras líneas de trabajo:
 
-* ASROB-cade I: puesta a punto de la máquina
+* ÑapaCade: puesta a punto de la máquina
   * Cerrar la máquina
   * Decorar la máquina
   * Cortar los tornillos
