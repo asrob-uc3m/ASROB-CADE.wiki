@@ -1,5 +1,10 @@
 # 2017
 
+
+## 5 de Diciembre de 2017 ##
+* [David](https://github.com/David-Estevez) ha probado a instalar una pantalla táctil de 5" con una Raspi 3 y una tarjeta clonada de la ASROB-CADE. Resultados [aquí](https://github.com/asrob-uc3m/ASROB-CADE/issues/18).
+* [Jorge](https://github.com/JorgeRCobo) y [David](https://github.com/David-Estevez) ...
+
 ### 22 de Noviembre de 2017 ###
 * [Juan](https://github.com/JuanFdelArco) hoy no se ha peleado con FreeCAD (demasiado). Ha incluido el agujero de la pantalla en el modelo y ha redimensionado correctamente la CiB. Ha dejado documentado en el Spreadsheet del modelo las medidas que habria que cambiar para ambos tamaños de pantalla.
 
